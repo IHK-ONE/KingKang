@@ -1,3 +1,5 @@
+# 项目暂停更新
+
 # KingKang for Android
 
 在一台 Android 手机上运行完整的 Kali Linux，并直接和安全研究 Agent 对话。
